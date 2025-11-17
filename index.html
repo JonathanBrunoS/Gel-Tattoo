@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Gel Tattoo - Arte na Pele com 27 Premiações</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Cor de destaque (dourado) */
+        .text-gold {
+            color: #D4AF37; /* Um tom de dourado mais clássico */
+        }
+        .bg-gold {
+            background-color: #D4AF37;
+        }
+        .border-gold {
+            border-color: #D4AF37;
+        }
+
+        /* Ajuste para a logo que tem fundo branco */
+        .logo-container {
+            width: 5.5rem; /* 88px */
+            height: 5.5rem; /* 88px */
+        }
+    </style>
+    
+    <script>
+        // Configuração do Tailwind para usar a cor dourada
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'dark-gold': '#B8860B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-gray-200">
+
+    <!-- ========== Header ========== -->
+    <header class="bg-black/80 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-900">
+        <nav class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+            <!-- Logo -->
+            <a href="#home" class="flex items-center space-x-3">
+                <!-- A logo JPG está em um container circular para disfarçar o fundo branco -->
+                <div class="logo-container rounded-full overflow-hidden border-2 border-gold p-1.5">
+                    <img class="h-full w-full object-cover rounded-full" 
+                         src="https://i.postimg.cc/kgFYGySB/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-52-18-3ed9e73d.jpg" 
+                         alt="Logo Studio Gel Tattoo"
+                         onerror="this.src='https://placehold.co/88x88/000000/D4AF37?text=GEL'; this.onerror=null;">
+                </div>
+                <span class="text-xl font-bold text-white hidden sm:block">Gel Tattoo</span>
+            </a>
+
+            <!-- Links de Navegação (Desktop) -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#sobre" class="text-gray-300 hover:text-gold transition-colors">Sobre</a>
+                <a href="#galeria" class="text-gray-300 hover:text-gold transition-colors">Galeria</a>
+                <a href="#studio" class="text-gray-300 hover:text-gold transition-colors">O Studio</a>
+                <a href="#contato" class="text-gray-300 hover:text-gold transition-colors">Contato</a>
+            </div>
+
+            <!-- Botão de Agendamento (Desktop) -->
+            <div class="hidden md:block">
+                <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio!" target="_blank" class="bg-gold text-black font-bold py-2.5 px-5 rounded-lg text-sm hover:bg-dark-gold transition-colors">
+                    Agendar Horário
+                </a>
+            </div>
+
+            <!-- Botão Hamburger (Mobile) -->
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-300 hover:text-gold" aria-label="Abrir menu">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h16"></path></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="md:hidden hidden bg-black/95">
+            <div class="flex flex-col items-center space-y-5 py-8">
+                <a href="#sobre" class="text-gray-300 hover:text-gold transition-colors text-lg" onclick="closeMenu()">Sobre</a>
+                <a href="#galeria" class="text-gray-300 hover:text-gold transition-colors text-lg" onclick="closeMenu()">Galeria</a>
+                <a href="#studio" class="text-gray-300 hover:text-gold transition-colors text-lg" onclick="closeMenu()">O Studio</a>
+                <a href="#contato" class="text-gray-300 hover:text-gold transition-colors text-lg" onclick="closeMenu()">Contato</a>
+                <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio!" target="_blank" class="bg-gold text-black font-bold py-3 px-6 rounded-lg text-base hover:bg-dark-gold transition-colors">
+                    Agendar Horário
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== Seção Hero ========== -->
+    <section id="home" class="h-[90vh] min-h-[600px] relative flex items-center justify-center text-center text-white" 
+             style="background-image: url('https://i.postimg.cc/7LJCXKnQ/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-52-18-3469a6cb.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/70"></div>
+        
+        <div class="relative z-10 p-4">
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight mb-4">
+                Studio Gel Tattoo
+            </h1>
+            <p class="text-xl sm:text-2xl md:text-3xl font-light text-gold mb-8">
+                Arte na Pele com 27 Premiações
+            </p>
+            <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio!" target="_blank" class="bg-gold text-black font-bold py-3 px-10 rounded-lg text-lg hover:bg-dark-gold transition-colors transform hover:scale-105">
+                Faça seu Orçamento
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== Seção Sobre ========== -->
+    <section id="sobre" class="py-20 sm:py-28 bg-gray-950">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center">
+            <!-- Imagem -->
+            <div>
+                <img src="https://i.postimg.cc/hPn9vR1t/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-39-96f67136.jpg" 
+                     alt="Premiações do Studio Gel Tattoo" 
+                     class="rounded-lg shadow-xl w-full h-auto object-cover"
+                     onerror="this.src='https://placehold.co/600x400/111827/D4AF37?text=27+Premia%C3%A7%C3%B5es'; this.onerror=null;">
+            </div>
+            
+            <!-- Texto -->
+            <div class="text-center md:text-left">
+                <span class="text-sm font-bold text-gold uppercase">Nossa História</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white my-4">
+                    Excelência e Paixão pela Arte
+                </h2>
+                <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                    O Studio Gel Tattoo nasceu da paixão pela tatuagem e do compromisso com a arte. Liderado pelo renomado tatuador Gel, nosso studio se orgulha de transformar ideias em obras de arte permanentes.
+                </p>
+                <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                    Com um foco incansável na qualidade e na técnica, acumulamos
+                    <strong class="text-gold">27 premiações</strong> em diversas convenções, um testemunho do nosso profissionalismo e da confiança que nossos clientes depositam em nosso trabalho.
+                </p>
+                <a href="#galeria" class="text-gold font-semibold text-lg hover:text-dark-gold transition-colors">
+                    Veja nossos trabalhos &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Seção Galeria de Trabalhos ========== -->
+    <section id="galeria" class="py-20 sm:py-28 bg-black">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-bold text-gold uppercase">Portfólio</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white my-4">
+                    Nossas Obras de Arte
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Confira alguns dos trabalhos realizados no studio. Para ver mais, siga nosso Instagram.
+                </s_>
+            </div>
+
+            <!-- 
+                INSTRUÇÃO PARA VOCÊ:
+                Para adicionar mais fotos, basta copiar um dos blocos <div> abaixo
+                e trocar o link em "src="..."".
+            -->
+            
+            <!-- Grid da Galeria -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                
+                <!-- Imagem 1 (Fechamento Costas) - Ocupa mais espaço -->
+                <div class="col-span-2 row-span-2 rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/CMGqW6TX/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-52-18-a2606131.jpg"
+                         alt="Tatuagem fechamento de costas"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/600x600/000000/D4AF37?text=Arte+Exclusiva'; this.onerror=null;">
+                </div>
+                
+                <!-- Imagem 2 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/WpkntnLV/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-40-cf5e57fd.jpg"
+                         alt="Arte de tatuagem"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/300x300/000000/D4AF37?text=Arte'; this.onerror=null;">
+                </div>
+                
+                <!-- Imagem 3 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/SKn93SmS/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-42-2f7f0531.jpg"
+                         alt="Logo na porta do studio"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/300x300/000000/D4AF37?text=Arte'; this.onerror=null;">
+                </div>
+                
+                <!-- Imagem 4 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="httpsstatic://i.postimg.cc/Jn95PyXH/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-40-892f5e89.jpg"
+                         alt="Detalhe studio"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/300x300/000000/D4AF37?text=Arte'; this.onerror=null;">
+                </div>
+
+                <!-- Imagem 5 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/Bv7gP7QR/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-40-dc45134a.jpg"
+                         alt="Entrada do studio"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/300x300/000000/D4AF37?text=Arte'; this.onerror=null;">
+                </div>
+
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://www.instagram.com/studio_geltattoo/" target="_blank" class="bg-gold text-black font-bold py-3 px-10 rounded-lg text-lg hover:bg-dark-gold transition-colors transform hover:scale-105">
+                    Ver mais no Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== Seção O Studio ========== -->
+    <section id="studio" class="py-20 sm:py-28 bg-gray-950">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-bold text-gold uppercase">Nosso Espaço</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white my-4">
+                    Conforto e Segurança
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Um ambiente preparado para você ter a melhor experiência, com higiene e conforto.
+                </s_>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Imagem Studio 1 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/KjStt6X7/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-39-ca103201.jpg"
+                         alt="Sala de espera do Studio Gel Tattoo"
+                         class="h-80 w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/400x300/111827/D4AF37?text=Sala+de+Espera'; this.onerror=null;">
+                    <div class="p-4 bg-gray-900">
+                        <h3 class="text-white font-bold text-xl">Sala de Espera</h3>
+                        <p class="text-gray-400">Conforto enquanto você aguarda.</p>
+                    </div>
+                </div>
+
+                <!-- Imagem Studio 2 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group">
+                    <img src="https://i.postimg.cc/Njg7JvyF/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-41-c480d0de.jpg"
+                         alt="Área de tatuagem do Studio Gel Tattoo"
+                         class="h-80 w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/400x300/111827/D4AF37?text=%C3%81rea+de+Tattoo'; this.onerror=null;">
+                    <div class="p-4 bg-gray-900">
+                        <h3 class="text-white font-bold text-xl">Área de Procedimento</h3>
+                        <p class="text-gray-400">Equipamentos de ponta e higiene.</p>
+                    </div>
+                </div>
+
+                <!-- Imagem Studio 3 -->
+                <div class="rounded-lg overflow-hidden shadow-xl group sm:col-span-2 lg:col-span-1">
+                    <img src="https://i.postimg.cc/hPn9vR1t/Imagem-do-Whats-App-de-2025-11-13-a(s)-11-51-39-96f67136.jpg"
+                         alt="Premiações do Studio"
+                         class="h-80 w-full object-cover group-hover:scale-105 transition-transform duration-300"
+                         onerror="this.src='https://placehold.co/400x300/111827/D4AF37?text=Premia%C3%A7%C3%B5es'; this.onerror=null;">
+                    <div class="p-4 bg-gray-900">
+                        <h3 class="text-white font-bold text-xl">Nossas Conquistas</h3>
+                        <p class="text-gray-400">27 premiações e contando.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Seção Avaliações ========== -->
+    <section id="avaliacoes" class="py-20 sm:py-28 bg-black">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">
+                    Clientes 100% Satisfeitos
+                </h2>
+                <div class="flex justify-center items-center space-x-1 mb-6">
+                    <!-- 5 Estrelas Douradas (SVG) -->
+                    <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                    <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                    <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                    <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                    <svg class="w-8 h-8 text-gold" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.54-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.07-3.292z"></path></svg>
+                </div>
+                <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                    Somos nota 5 estrelas no Google! Isso é reflexo do nosso cuidado em cada etapa, desde o atendimento e criação do desenho até a finalização da tatuagem.
+                </p>
+                <!-- Você pode adicionar o link direto para as avaliações do Google aqui -->
+                <a href="https://www.google.com/search?q=Gel+tattoo+R.+Aricanga%2C+931A" target="_blank" class="text-gold font-semibold text-lg hover:text-dark-gold transition-colors">
+                    Ver avaliações no Google &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Seção Contato e Localização ========== -->
+    <section id="contato" class="py-20 sm:py-28 bg-gray-950">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sm font-bold text-gold uppercase">Contato</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white my-4">
+                    Agende sua Sessão
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Entre em contato ou venha nos visitar. Estamos prontos para transformar sua ideia em arte.
+                </s_>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Informações de Contato -->
+                <div class="space-y-8">
+                    <!-- Endereço -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 bg-gold/10 p-3 rounded-full">
+                            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">Endereço</h3>
+                            <p class="text-gray-300">R. Aricanga, 931A - sala 06 - Vila Silvia, São Paulo - SP, 08160-000</p>
+                            <a href="https://www.google.com/maps/place/R.+Aricanga,+931a+-+Vila+Silvia,+S%C3%A3o+Paulo+-+SP,+08160-000,+Brasil/@-23.5132961,-46.4607856,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce64f77435f12b:0x8a5e89a6963f46b4!8m2!3d-23.5132961!4d-46.4607856!16s%2Fg%2F11bw3g_qg1?entry=ttu" target="_blank" class="text-gold hover:text-dark-gold mt-1 inline-block">
+                                Ver no mapa
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Horários -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 bg-gold/10 p-3 rounded-full">
+                            <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">Horário de Funcionamento</h3>
+                            <p class="text-gray-300">Todos os dias</p>
+                            <p class="text-gray-300">09:00 – 19:00</p>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0 bg-gold/10 p-3 rounded-full">
+                            <!-- Icone do WhatsApp -->
+                            <svg class="w-6 h-6 text-gold" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.001-6.556 5.338-11.895 11.893-11.895 3.181.001 6.167 1.24 8.4 3.481 2.233 2.24 3.481 5.22 3.48 8.401-0.002 6.557-5.338 11.895-11.896 11.895c-1.995 0-3.903-0.52-5.586-1.45L.057 24zM6.603 9.289c-0.196-0.418-0.38-0.442-0.55-0.446-0.161-0.004-0.34-0.004-0.507-0.004-0.166 0-0.437 0.062-0.661 0.309-0.232 0.246-0.89 0.864-0.89 2.099s0.914 2.427 1.037 2.599c0.124 0.17 1.77 2.684 4.298 3.769 0.587 0.254 1.05 0.408 1.405 0.518 0.578 0.18 1.033 0.154 1.405 0.092 0.43-0.07 1.255-0.513 1.429-1.018 0.174-0.505 0.174-0.931 0.124-1.018-0.05-0.088-0.161-0.13-0.33-0.218-0.168-0.088-1.035-0.508-1.2-0.568s-0.285-0.088-0.409 0.088c-0.124 0.176-0.45 0.568-0.55 0.683-0.101 0.115-0.197 0.13-0.33 0.043s-0.578-0.212-1.107-0.672c-0.41-0.358-0.68-0.801-0.75-0.932-0.07-0.13 0.0-0.207 0.088-0.284 0.08-0.07 0.176-0.186 0.264-0.274 0.079-0.079 0.124-0.14 0.186-0.237 0.062-0.088 0.03-0.176-0.01-0.254-0.05-0.088-0.41-1.031-0.56-1.404z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-white">WhatsApp</h3>
+                            <p class="text-gray-300">+55 11 96681-3681</p>
+                            <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio!" target="_blank" class="text-gold hover:text-dark-gold mt-1 inline-block">
+                                Enviar mensagem
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="rounded-lg overflow-hidden h-96 md:h-full">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.535919010196!2d-46.4633606248967!3d-23.51329606019544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce64f77435f12b%3A0x8a5e89a6963f46b4!2sR.%20Aricanga%2C%20931a%20-%20Vila%20Silvia%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008160-000%2C%20Brasil!5e0!3m2!1spt-BR!2sde!4v1731888040401!5m2!1spt-BR!2sde" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="rounded-lg">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ========== Footer ========== -->
+    <footer class="bg-black border-t border-gray-900 py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center space-x-6 mb-6">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/studio_geltattoo/" target="_blank" class="text-gray-500 hover:text-gold transition-colors" aria-label="Instagram">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.644-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.268.192-6.181 2.1-6.374 6.373C.014 8.333 0 8.742 0 12s.014 3.667.072 4.947c.193 4.272 2.105 6.18 6.374 6.373 1.28.058 1.688.072 4.947.072s3.667-.014 4.947-.072c4.268-.192 6.181-2.1 6.374-6.373.058-1.28.072-1.688.072-4.947s-.014-3.667-.072-4.947c-.193-4.272-2.105-6.18-6.374-6.373C15.667.014 15.258 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z"></path></svg>
+                </a>
+                <!-- WhatsApp -->
+                <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio!" target="_blank" class="text-gray-500 hover:text-gold transition-colors" aria-label="WhatsApp">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.001-6.556 5.338-11.895 11.893-11.895 3.181.001 6.167 1.24 8.4 3.481 2.233 2.24 3.481 5.22 3.48 8.401-0.002 6.557-5.338 11.895-11.896 11.895c-1.995 0-3.903-0.52-5.586-1.45L.057 24zM6.603 9.289c-0.196-0.418-0.38-0.442-0.55-0.446-0.161-0.004-0.34-0.004-0.507-0.004-0.166 0-0.437 0.062-0.661 0.309-0.232 0.246-0.89 0.864-0.89 2.099s0.914 2.427 1.037 2.599c0.124 0.17 1.77 2.684 4.298 3.769 0.587 0.254 1.05 0.408 1.405 0.518 0.578 0.18 1.033 0.154 1.405 0.092 0.43-0.07 1.255-0.513 1.429-1.018 0.174-0.505 0.174-0.931 0.124-1.018-0.05-0.088-0.161-0.13-0.33-0.218-0.168-0.088-1.035-0.508-1.2-0.568s-0.285-0.088-0.409 0.088c-0.124 0.176-0.45 0.568-0.55 0.683-0.101 0.115-0.197 0.13-0.33 0.043s-0.578-0.212-1.107-0.672c-0.41-0.358-0.68-0.801-0.75-0.932-0.07-0.13 0.0-0.207 0.088-0.284 0.08-0.07 0.176-0.186 0.264-0.274 0.079-0.079 0.124-0.14 0.186-0.237 0.062-0.088 0.03-0.176-0.01-0.254-0.05-0.088-0.41-1.031-0.56-1.404z"></path></svg>
+                </a>
+            </div>
+            <p class="text-gray-500">
+                © <span id="current-year"></span> Studio Gel Tattoo. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5511966813681?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20um%20or%C3%A7amento!" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all z-50" aria-label="Fale conosco no WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.001-6.556 5.338-11.895 11.893-11.895 3.181.001 6.167 1.24 8.4 3.481 2.233 2.24 3.481 5.22 3.48 8.401-0.002 6.557-5.338 11.895-11.896 11.895c-1.995 0-3.903-0.52-5.586-1.45L.057 24zM6.603 9.289c-0.196-0.418-0.38-0.442-0.55-0.446-0.161-0.004-0.34-0.004-0.507-0.004-0.166 0-0.437 0.062-0.661 0.309-0.232 0.246-0.89 0.864-0.89 2.099s0.914 2.427 1.037 2.599c0.124 0.17 1.77 2.684 4.298 3.769 0.587 0.254 1.05 0.408 1.405 0.518 0.578 0.18 1.033 0.154 1.405 0.092 0.43-0.07 1.255-0.513 1.429-1.018 0.174-0.505 0.174-0.931 0.124-1.018-0.05-0.088-0.161-0.13-0.33-0.218-0.168-0.088-1.035-0.508-1.2-0.568s-0.285-0.088-0.409 0.088c-0.124 0.176-0.45 0.568-0.55 0.683-0.101 0.115-0.197 0.13-0.33 0.043s-0.578-0.212-1.107-0.672c-0.41-0.358-0.68-0.801-0.75-0.932-0.07-0.13 0.0-0.207 0.088-0.284 0.08-0.07 0.176-0.186 0.264-0.274 0.079-0.079 0.124-0.14 0.186-0.237 0.062-0.088 0.03-0.176-0.01-0.254-0.05-0.088-0.41-1.031-0.56-1.404z"></path></svg>
+    </a>
+    
+    <!-- JavaScript -->
+    <script>
+        // Menu Mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+        }
+
+        // Smooth Scroll (para links internos)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.hash !== "") {
+                    // Previne o comportamento padrão, exceto para o link da logo para #home
+                    if(this.hash !== "#home") {
+                        e.preventDefault();
+                    }
+
+                    const hash = this.hash;
+                    const targetElement = document.querySelector(hash);
+                    
+                    if(targetElement) {
+                        const headerOffset = 80; // Altura do header
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Atualiza o ano no rodapé
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
